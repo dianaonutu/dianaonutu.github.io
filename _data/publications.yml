@@ -1,0 +1,27 @@
+# Publications shown on the homepage, newest first.
+# Fields: title, authors, conference, conference_short (badge), pdf, code, page, bibtex,
+#         image (teaser, e.g. ./assets/img/my_paper.png), notes (e.g. "Oral"), others (free HTML)
+
+main:
+
+  - title: "Amortizing Scaling Law Construction Costs"
+    authors: Jha*, <strong>Onuțu*</strong>, Mallik*, Haldar*, Laing, Ajroldi, Liu, Vanschoren, Klein &nbsp;(*equal contribution)
+    conference_short: NeurIPS-W
+    conference: NeurIPS 2026 Workshop <strong>(AXIOM)</strong>.
+    pdf: https://arxiv.org/abs/2609.05016
+
+  - title: "Deriving Scaling Laws for OpenEuroLLM Models: Learning Rate, Batch Size and Loss"
+    authors: Ajroldi, <strong>Onuțu</strong>, AlTahan, Franke, Pyysalo, Jitsev, Klein
+    conference_short: arXiv
+    conference: arXiv preprint, 2026.
+    pdf: https://arxiv.org/abs/2608.28308
+    code: https://github.com/OpenEuroLLM/dense_english_scaling_laws
+    others: <a href="https://huggingface.co/openeurollm/dense_english_scaling_laws" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">Models</a>
+
+  - title: "Score Matching on Large Geometric Graphs for Cosmology Generation"
+    authors: <strong>Onuțu</strong>, Zhao, Vanschoren, Menkovski
+    conference_short: DS
+    conference: Discovery Science <strong>(DS)</strong>, 2025. LNCS vol. 16090, Springer.
+    pdf: https://arxiv.org/abs/2508.16990
+    code: https://github.com/dianaonutu/score-egnn-cosmology
+    others: <a href="https://doi.org/10.1007/978-3-032-05461-6_2" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">Springer</a>
