@@ -1,23 +1,22 @@
 # Basic Information
-title: Your Name
-position: Ph.D. Student
-affiliation: Your Affiliation
-affiliation_link: https://www.example.edu/
-email: yourname (at) example.edu
+title: "Diana Onutu"
+position: "PhD Candidate"
+affiliation: "Eindhoven University of Technology / OpenEuroLLM"
+affiliation_link: "https://www.tue.nl/en/"
+email: "d.onutu@tue.nl"
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant Jekyll theme for an academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+keywords: "Diana Alexandra Onutu, scaling laws, multilingual LLM pretraining, diffusion language models, TU/e, OpenEuroLLM"
+description: "Diana Alexandra Onutu is a PhD candidate at Eindhoven University of Technology researching language model scaling laws, model exploration pretraining, and diffusion language models."
+canonical: "https://dianaonutu.github.io/"
 
 # Links
 # If you don't need one of them, you may delete the corresponding line.
-google_scholar: https://scholar.google.com/
+google_scholar: https://scholar.google.com/citations?hl=en&user=smrRc5YAAAAJ
 cv_link: assets/files/curriculum_vitae.pdf
-github_link: https://github.com/
-linkedin: https://www.linkedin.com/
-twitter: https://twitter.com/
+github_link: https://github.com/dianaonutu
+linkedin: https://www.linkedin.com/in/diana-onutu/
 
 # Images (e.g., your profile picture and your website's favicon)
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively.
