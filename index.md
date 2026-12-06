@@ -15,7 +15,7 @@ Within the consortium, I lead the multilingual scaling laws research: deriving l
 
 Before my PhD, I completed an MSc in Data Science and Artificial Intelligence (cum laude) at TU/e, with a thesis at [SURF](https://www.surf.nl/en) on score matching for generating large geometric graphs in cosmology.
 
-I am open to internships, collaborations and research visits. Feel free to [reach out](mailto:d.onutu@tue.nl).
+I am open to internships, collaborations and research visits. Feel free to reach out: d.onutu@tue.nl.
 
 ## Research Interests
 
@@ -23,7 +23,13 @@ I study how to pretrain LLMs efficiently, from predicting how models scale to de
 
 - **Scaling laws:** Predicting loss and optimal hyperparameters across scales, and making these predictions cheaper to obtain with Bayesian optimization.
 - **Model exploration:** Finding architectures that train efficiently, scale well and are fast at inference, including diffusion language models.
-- **Pretraining LLMs:** Training open, multilingual European models at scale within OpenEuroLLM.
+
+
+## Compute Grants
+
+- **NWO Large Compute Grant**, 250,000 H100 GPU-hours on Snellius for LLM and multimodal research for the AMOR/e Lab; lead writer (2026)
+- **NWO SURF Grant EINF-10541**, 5,000 H100 GPU-hours on Snellius; lead writer (2024, during MSc)
+
 
 ## News
 
@@ -37,21 +43,3 @@ I study how to pretrain LLMs efficiently, from predicting how models scale to de
 - **[Apr. 2025]** Started my PhD at TU/e within OpenEuroLLM.
 
 {% include_relative _includes/publications.md %}
-
-## Grants
-
-- **NWO Large Compute Grant**, 250,000 H100 GPU-hours on Snellius for LLM and multimodal research for the AMOR/e Lab; lead writer (2026)
-- **NWO SURF Grant EINF-10541**, 5,000 H100 GPU-hours on Snellius; lead writer (2024, during MSc)
-
-## Talks & Service
-
-- **Panelist**, SURF Research Day: sovereign LLM development in Europe (2026)
-- **Organiser**, Diffusion Lecture Series (2026); AMOR/e Lab Society Talks, the lab's internal research talks (ongoing)
-- **Volunteer**, TU/e Math & CS Alumni Night: career advice for second-year students (2025)
-
-## Teaching
-
-Teaching assistant for Deep Learning and Machine Learning courses at TU/e:
-
-- **Teaching Assistant (PhD)** (2025–present)
-- **Student Teaching Assistant** (2020–2024)
