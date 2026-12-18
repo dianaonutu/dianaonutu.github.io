@@ -7,6 +7,20 @@ layout: homepage
   .publications ol.bibliography li .abbr.no-teaser { flex: 0 0 7.5rem; }
 </style>
 
+<nav style="display:flex; flex-wrap:wrap;
+  justify-content:center; gap:8px 1.4em;
+  padding:14px 0; margin-bottom:30px;
+  border-bottom:1px solid #88a6a6;
+  font:600 15px/1.6 Arial,sans-serif;">
+
+  <a href="/">Home</a>
+  <a href="#research-interests">Research</a>
+  <a href="#news">News</a>
+  <a href="#publications">Publications</a>
+  <a href="/oslo-oellm.html">Blog</a>
+
+</nav>
+
 ## About Me
 
 I am a PhD candidate in the [AMOR/e Lab](https://amore-labs.github.io/website/) advised by [Joaquin Vanschoren](https://joaquinvanschoren.github.io/home/) and part of [OpenEuroLLM](https://openeurollm.eu/), the EU consortium building open, multilingual European foundation models. My research contributes to the pretraining efforts of the project, where I collaborate closely with [Aaron Klein](https://aaronkl.github.io/) (ELLIS Institute Tübingen) and other researchers and engineers across Europe.
