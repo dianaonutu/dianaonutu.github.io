@@ -33,7 +33,7 @@ I study how to pretrain LLMs efficiently, from predicting how models scale to de
 
 ## News
 
-- **[Dec. 2026]** Presented our multilingual scaling laws results and led a special interest group on diffusion language models at the OpenEuroLLM consortium meeting in Oslo.
+- **[Dec. 2026]** Presented our multilingual scaling laws results and led a special interest group on diffusion language models at the OpenEuroLLM consortium meeting in Oslo. [Read my blog post →](/oslo.html)
 - **[Sep. 2026]** *Amortizing Scaling Law Construction Costs* is out on [arXiv](https://arxiv.org/abs/2609.05016) and accepted at the NeurIPS 2026 AXIOM Workshop.
 - **[Aug. 2026]** *Deriving Scaling Laws for OpenEuroLLM Models* is out on [arXiv](https://arxiv.org/abs/2608.28308). All pretraining runs are [open-sourced](https://huggingface.co/openeurollm/dense_english_scaling_laws).
 - **[Jul. 2026]** Research visit to Aaron Klein's lab at the ELLIS Institute Tübingen.
